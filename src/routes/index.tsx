@@ -13,22 +13,22 @@ import posterKalki from "@/assets/poster-kalki.jpg";
 import posterEcho from "@/assets/poster-echo.jpg";
 import posterBlackMirror from "@/assets/poster-blackmirror.jpg";
 import posterExtraction from "@/assets/poster-extraction.jpg";
-import anilPortrait from "@/assets/anil-portrait.jpg.asset.json";
+import anudeeppPortrait from "@/assets/anudeepp.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Anil Choppara — VFX Render Wrangler & Pipeline Support" },
+      { title: "Anudeepp Reddy putta — VFX Render Wrangler & Pipeline Support" },
       {
         name: "description",
         content:
-          "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions.",
+          "Portfolio of Anudeepp Reddy putta, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions.",
       },
-      { property: "og:title", content: "Anil Choppara — VFX Render Wrangler & Pipeline Support" },
+      { property: "og:title", content: "Anudeepp Reddy putta — VFX Render Wrangler & Pipeline Support" },
       {
         property: "og:description",
         content:
-          "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions.",
+          "Portfolio of Anudeepp Reddy putta, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -201,7 +201,7 @@ function Index() {
         <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-6">
           <a href="#top" className="min-w-0">
             <span className="block truncate font-display text-sm font-bold tracking-[0.3em] text-foreground uppercase">
-              Anil Choppara
+              Anudeepp Reddy putta
             </span>
             <span className="block truncate text-[11px] tracking-widest text-primary uppercase">
               VFX Pipeline
@@ -280,8 +280,8 @@ function Index() {
           <Reveal>
             <div className="glass relative w-full max-w-[280px] overflow-hidden rounded-xl">
               <img
-                src={anilPortrait.url}
-                alt="Portrait of Anil Choppara wearing a Digital Domain India shirt"
+                src={anudeeppPortrait}
+                alt="Portrait of Anudeepp Reddy putta wearing a Digital Domain India shirt"
                 loading="lazy"
                 width={703}
                 height={782}
@@ -292,7 +292,7 @@ function Index() {
           </Reveal>
           <Reveal delay={100}>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I am <span className="text-foreground">Anil Choppara</span>, a VFX production and
+              I am <span className="text-foreground">Anudeepp Reddy putta</span>, a VFX production and
               pipeline professional with over five years of experience at Digital Domain India. I
               specialise in Render Wrangling, Production Support, Pipeline Support, render farm
               monitoring, troubleshooting, automation, and ensuring efficient delivery of high-end
@@ -442,7 +442,7 @@ function Index() {
       <Section id="contact" label="07 — Contact" title="Get In Touch">
         <Reveal>
           <div className="glass rounded-xl p-10 text-center">
-            <h3 className="font-display text-3xl font-black text-foreground">Anil Choppara</h3>
+            <h3 className="font-display text-3xl font-black text-foreground">Anudeepp Reddy putta</h3>
             <p className="mt-3 text-sm tracking-[0.3em] text-primary uppercase">
               VFX Pipeline Professional
             </p>
@@ -461,7 +461,7 @@ function Index() {
             and pipeline innovation.
           </p>
           <p className="mt-6 text-xs tracking-[0.3em] text-muted-foreground uppercase">
-            © {new Date().getFullYear()} Anil Choppara
+            © {new Date().getFullYear()} Anudeepp Reddy putta
           </p>
         </div>
       </footer>
