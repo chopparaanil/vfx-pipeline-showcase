@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Anil Choppara — VFX Render Wrangler & Pipeline Support" },
+      { name: "description", content: "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Anil Choppara — VFX Render Wrangler & Pipeline Support" },
+      { property: "og:description", content: "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Anil Choppara — VFX Render Wrangler & Pipeline Support" },
+      { name: "twitter:description", content: "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4b8893b3-c4f2-4831-b324-471757c1796a/id-preview-618c12bf--894b020e-cf2d-443f-b7b3-52e2829b1ba9.lovable.app-1785077166286.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4b8893b3-c4f2-4831-b324-471757c1796a/id-preview-618c12bf--894b020e-cf2d-443f-b7b3-52e2829b1ba9.lovable.app-1785077166286.png" },
     ],
     links: [
       {

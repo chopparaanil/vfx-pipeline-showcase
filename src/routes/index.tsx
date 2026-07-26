@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "5+ years of render wrangling, production support and pipeline engineering on large-scale Hollywood and international VFX productions.",
+          "Portfolio of Anil Choppara, Render Wrangler and Pipeline Support engineer with 5+ years at Digital Domain India supporting Hollywood VFX productions.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
