@@ -5,6 +5,15 @@ import heroBg from "@/assets/hero-bg.jpg";
 import posterAgatha from "@/assets/poster-agatha.jpg";
 import posterDevara from "@/assets/poster-devara.jpg";
 import posterWakanda from "@/assets/poster-wakanda.jpg";
+import posterVillage from "@/assets/poster-village.jpg";
+import posterStree from "@/assets/poster-stree.jpg";
+import posterRRR from "@/assets/poster-rrr.jpg";
+import posterKGF2 from "@/assets/poster-kgf2.jpg";
+import posterKalki from "@/assets/poster-kalki.jpg";
+import posterEcho from "@/assets/poster-echo.jpg";
+import posterBlackMirror from "@/assets/poster-blackmirror.jpg";
+import posterExtraction from "@/assets/poster-extraction.jpg";
+import anilPortrait from "@/assets/anil-portrait.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -74,12 +83,92 @@ const PROJECTS = [
     description:
       "Provided pipeline support, troubleshooting, production assistance, and technical solutions for VFX teams working on Marvel's blockbuster production.",
   },
+  {
+    title: "The Village",
+    year: "2025",
+    role: "Render Wrangler • Pipeline Support",
+    studio: "Digital Domain",
+    poster: posterVillage,
+    description:
+      "Handled render farm scheduling and pipeline troubleshooting across atmospheric horror sequences and heavy simulation shots.",
+  },
+  {
+    title: "Stree",
+    year: "2018",
+    role: "Production Support",
+    studio: "Digital Domain",
+    poster: posterStree,
+    description:
+      "Supported artists with shot management, data wrangling and daily delivery workflows throughout the production.",
+  },
+  {
+    title: "RRR",
+    year: "2022",
+    role: "Render Wrangler • Production Support",
+    studio: "Digital Domain",
+    poster: posterRRR,
+    description:
+      "Monitored large-scale render submissions for fire, crowd and destruction shots, keeping heavy frames on schedule.",
+  },
+  {
+    title: "KGF Chapter 2",
+    year: "2022",
+    role: "Render Wrangler",
+    studio: "Digital Domain",
+    poster: posterKGF2,
+    description:
+      "Managed render queues and farm resources for dust, smoke and large environment extension sequences.",
+  },
+  {
+    title: "Kalki 2898 AD",
+    year: "2024",
+    role: "Render Wrangler • Pipeline Support",
+    studio: "Digital Domain",
+    poster: posterKalki,
+    description:
+      "Supported sci-fi environment and FX rendering at scale, optimising job distribution and resolving pipeline blockers.",
+  },
+  {
+    title: "Echo",
+    year: "2024",
+    role: "Production Support • Pipeline Support",
+    studio: "Digital Domain",
+    poster: posterEcho,
+    description:
+      "Provided episodic production support, asset tracking and pipeline tooling assistance for the series.",
+  },
+  {
+    title: "Black Mirror",
+    year: "2023",
+    role: "Pipeline & Technical Support",
+    studio: "Digital Domain",
+    poster: posterBlackMirror,
+    description:
+      "Delivered technical support and pipeline troubleshooting for high-concept episodic visual effects work.",
+  },
+  {
+    title: "Extraction",
+    year: "2020",
+    role: "Render Wrangler • Production Support",
+    studio: "Digital Domain",
+    poster: posterExtraction,
+    description:
+      "Wrangled renders for action, environment and cleanup shots while supporting artists through tight delivery windows.",
+  },
 ];
 
 const TIMELINE = [
+  { year: "2018", title: "Stree", note: "Production Support" },
+  { year: "2020", title: "Extraction", note: "Render Wrangler • Production Support" },
   { year: "2022", title: "Black Panther: Wakanda Forever", note: "Pipeline & Technical Support" },
+  { year: "2022", title: "RRR", note: "Render Wrangler • Production Support" },
+  { year: "2022", title: "KGF Chapter 2", note: "Render Wrangler" },
+  { year: "2023", title: "Black Mirror", note: "Pipeline & Technical Support" },
   { year: "2024", title: "Agatha All Along", note: "Render Wrangler • Production • Pipeline" },
   { year: "2024", title: "Devara Part 1", note: "Render Wrangler • Production Support" },
+  { year: "2024", title: "Kalki 2898 AD", note: "Render Wrangler • Pipeline Support" },
+  { year: "2024", title: "Echo", note: "Production Support • Pipeline Support" },
+  { year: "2025", title: "The Village", note: "Render Wrangler • Pipeline Support" },
 ];
 
 const NAV = [
@@ -187,8 +276,21 @@ function Index() {
 
       {/* About */}
       <Section id="about" label="01 — About" title="About Me">
-        <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
+        <div className="grid gap-10 lg:grid-cols-[auto_1.2fr_1fr] lg:items-start">
           <Reveal>
+            <div className="glass relative w-full max-w-[280px] overflow-hidden rounded-xl">
+              <img
+                src={anilPortrait.url}
+                alt="Portrait of Anil Choppara wearing a Digital Domain India shirt"
+                loading="lazy"
+                width={703}
+                height={782}
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
+            </div>
+          </Reveal>
+          <Reveal delay={100}>
             <p className="text-lg leading-relaxed text-muted-foreground">
               I am <span className="text-foreground">Anil Choppara</span>, a VFX production and
               pipeline professional with over five years of experience at Digital Domain India. I
@@ -201,7 +303,7 @@ function Index() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 ["5+", "Years Experience"],
-                ["3", "Featured Titles"],
+                ["11", "Featured Titles"],
                 ["24/7", "Farm Monitoring"],
                 ["DD", "Digital Domain India"],
               ].map(([v, l]) => (
