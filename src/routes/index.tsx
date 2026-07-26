@@ -139,9 +139,9 @@ function Index() {
           alt="Dark render farm corridor with glowing blue server racks"
           width={1920}
           height={1088}
-          className="animate-slow-zoom absolute inset-0 h-full w-full object-cover opacity-40"
+          className="animate-slow-zoom absolute inset-0 h-full w-full object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,var(--background)_78%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,var(--background)_85%)]" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-background/80" />
         <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.07]">
           <div className="animate-scan h-px w-full bg-primary" />
