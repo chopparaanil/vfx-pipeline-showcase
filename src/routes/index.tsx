@@ -276,8 +276,21 @@ function Index() {
 
       {/* About */}
       <Section id="about" label="01 — About" title="About Me">
-        <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
+        <div className="grid gap-10 lg:grid-cols-[auto_1.2fr_1fr] lg:items-start">
           <Reveal>
+            <div className="glass relative w-full max-w-[280px] overflow-hidden rounded-xl">
+              <img
+                src={anilPortrait.url}
+                alt="Portrait of Anil Choppara wearing a Digital Domain India shirt"
+                loading="lazy"
+                width={703}
+                height={782}
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
+            </div>
+          </Reveal>
+          <Reveal delay={100}>
             <p className="text-lg leading-relaxed text-muted-foreground">
               I am <span className="text-foreground">Anil Choppara</span>, a VFX production and
               pipeline professional with over five years of experience at Digital Domain India. I
@@ -290,7 +303,7 @@ function Index() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 ["5+", "Years Experience"],
-                ["3", "Featured Titles"],
+                ["11", "Featured Titles"],
                 ["24/7", "Farm Monitoring"],
                 ["DD", "Digital Domain India"],
               ].map(([v, l]) => (
